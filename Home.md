@@ -16,7 +16,7 @@ Please comment / review the usefulness of these links and feel free to suggest m
 * [Questions & Intuition for Tackling Deep Learning Problems](https://blog.semantics3.com/questions-intuition-for-tackling-deep-learning-problems-2b3a22b32309?imm_mid=0f1a15)
 * [Recurrent Neural Networks](https://blog.openai.com/unsupervised-sentiment-neuron/)
 * [Recurrent Neural Networks pdf](https://arxiv.org/pdf/1704.01444.pdf)
-* [Misc](https://nmarkou.blogspot.ch/2017/02/the-black-magic-of-deep-learning-tips.html?imm_mid=0eeb7e&cmp=em-data-na-na-newsltr_20170315)
+* [Deep Learning - Tips and Tricks for the practitioner](https://nmarkou.blogspot.ch/2017/02/the-black-magic-of-deep-learning-tips.html?imm_mid=0eeb7e&cmp=em-data-na-na-newsltr_20170315)
 * [DeepLearningPapers](https://github.com/HFTrader/DeepLearningBook/blob/master/DeepLearningPapers.md)
 * [DeepLearningBook](https://github.com/HFTrader/DeepLearningBook)
 * [Udacity Foundations Of Deep Learning Nanodegree](http://bit.ly/dlfndprep)
