@@ -35,5 +35,5 @@ There are many different games which can be played with on the existing egambo_t
 * The game can have **Gravity** which means that stones fall down as in the popular [Connect-Four](https://de.wikipedia.org/wiki/Vier_gewinnt) game. 
 * Certain game types have a predefined number of randomly placed **Jokers** (stones which can be used by either player to form a **Run**).
 * Other game types have a predefined number of **Obstacles** which prevent both players from placing a run on these pre-occupied cells on the board.
-* Jokers and obstacles can occur (in small numbers) in the same game but may game types do not use either of these two features (because they most probably add to an advantage for the player who has the first move).
-* The reported advantage for the player with the first move might be compensated in future versions with special opening rules, as seen in [Renju](https://de.wikipedia.org/wiki/Renju).
+* Jokers and obstacles can occur (in small numbers) in the same game but many game types do not use either of these two features (because they most probably add to an advantage for the player who has the first move).
+* The advantage for the player with the first move might be compensated in future versions with special opening rules, as seen in [Renju](https://de.wikipedia.org/wiki/Renju).
