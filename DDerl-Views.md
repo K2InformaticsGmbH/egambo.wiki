@@ -1,9 +1,9 @@
 # DDerl Views and Game Management
 
-DDerl is a database browser which also serves as a management tool for egambo.
-The tool is based on imem (in-memory database on a MNESIA cluster). Views can be created based on SQL on the raw tables. Some Erlang specific data types (maps, tuples, lists, JSON) are supported and associated operations on those.
-DDerl gives access to data tables where game types are stored and the played games with their playing history.
-Important items of the egambo data are presented as tailor-made views. This includes operations (stored procedures) on the data. These predefined views were created by the system user and are accessible to all player accounts. All players currently have system super powers and can create their on views but those are normally reserved to be used by the creator only. The currently defined views include:
+**DDerl** is a database browser which also serves as a management tool for **egambo**.
+The tool is based on **imem* (in-memory database on a MNESIA cluster). Views can be created based on SQL on the raw tables. Some Erlang specific data types (maps, tuples, lists, JSON) are supported and associated operations on those.
+**DDerl** gives access to data tables where game types are stored and the played games with their playing history.
+Important items of the **egambo** data are presented as tailor-made views. This includes operations (stored procedures) on the data. These predefined views were created by the system user and are accessible to all player accounts. All players currently have system super powers and can create their on views but those are normally reserved to be used by the creator only. The currently defined views include:
 
 ### ddAccount 
 Table of Player accounts and internal bot accounts
