@@ -1,5 +1,5 @@
 ## EGAMBO
-egambo is an educational project based on Erlang server technology. An egambo server can host certain classes of games which can be played by humans or robots. The project is in an early stage and only one first category of games is implemented so far (as a rule engine). We name it **Tic-Tac-Challenge**.
+egambo is an educational game server project for the exploration of [Machine Learning](https://de.wikipedia.org/wiki/Maschinelles_Lernen) techniques based on [Erlang](https://de.wikipedia.org/wiki/Erlang_(Programmiersprache)) technology (for the server side). The source code is hosted on [GitHub](https://github.com/K2informaticsGmbH/egambo). An egambo server can host certain classes of board games which can be played by humans or robots. The project is in an early stage and only one first category of games is implemented so far (as a rule engine). We name it **Tic-Tac-Challenge**.
 
 ### EGAMBO rules
 * Players must create an account for themselves. A random integer AccountID is provided by the server. 
