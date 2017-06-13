@@ -29,7 +29,7 @@ There are many different games which can be played with on the existing egambo_t
 
 ### Tic-Tac-Challenge basic rules
 * The game is played on a rectangular board of 3 <= **Width** <= 19 and 3 <= **Height** <= 19 
-* The game server decides randomly, which of the two players can start with playing the first stone. This player will always be called X. The other player uses the alias O.
+* The game server decides randomly, which of the two players can start with playing the first stone. This player will always be called **X**. The other player uses the alias **O**.
 * The first player who places a minimum number **Run** of connected own stones (or jokers) in horizontal, vertical or diagonal direction wins the game (score +1). The other player looses the game (score -1). 
 * The game can be defined (in the GameType details) to take place on a **periodic** board where stones placed anywhere in the base board frame are mirrored in all directions (horizontally, vertically, diagonally). This can simulate an infinite board size to some extent and brings in new risks for recognizing the opponent's strategy.
 * The game can have **Gravity** which means that stones fall down as in the popular [Connect-Four](https://de.wikipedia.org/wiki/Vier_gewinnt) game. 
