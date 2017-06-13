@@ -1,5 +1,5 @@
 # Links
-Here are a few links to introduce to the different concepts used in this project.
+Here are a few links to introduce to the different concepts which might be used in this project to create strong game player bots using machine learnig techniques.
 Please comment / review the usefulness of these links and feel free to suggest more related links.
 * [An ANN implementation in erlang](https://github.com/Grzego/erlang-ann)
 * [TensorFlow Erlang Tools/Interfaces : GuildAI](https://github.com/guildai)
