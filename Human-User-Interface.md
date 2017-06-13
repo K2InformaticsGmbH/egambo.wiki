@@ -1,0 +1,1 @@
+A User Interface for efficient game playing by humans is under construction. We are thinking of having a very basic AngularJS implementation soon but would be very pleased to see alternative contributions in ELM (for the sake of education).
