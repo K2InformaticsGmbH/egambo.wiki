@@ -9,6 +9,7 @@ Please comment / review the usefulness of these links and feel free to suggest m
 * [A visual introduction to machine learning using D3.js](http://www.r2d3.us/visual-intro-to-machine-learning-part-1/)
 * [Artificial Neural Network](https://brilliant.org/wiki/artificial-neural-network/)
 * [CS231n Convolutional Neural Networks for Visual Recognition](http://cs231n.github.io/neural-networks-1/)
+* [CS231n Youtube playlist of Convolutional Neural Networks for Visual Recognition Winter 2016](https://www.youtube.com/playlist?list=PLkt2uSq6rBVctENoVBg1TpCC7OQi31AlC)
 * [Neural Networks and Deep Learning ](http://neuralnetworksanddeeplearning.com)
 * [Neuroevolution Through Erlang](http://www.cabafx.com/trading-ebooks-collection/newpdf/Handbook%20of%20Neuroevolution%20Through%20Erlang.pdf)
 * [Neural Networks in Erlang](http://www2.erlangcentral.org/wiki/?title=Erlang_and_Neural_Networks)
