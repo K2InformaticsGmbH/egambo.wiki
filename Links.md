@@ -28,3 +28,4 @@ Please comment / review the usefulness of these links and feel free to suggest m
 * [AI in Elixir](http://www.automatingthefuture.com/)
 * [Google AI Story](http://www.nytimes.com/2016/12/14/magazine/the-great-ai-awakening.html?_r=1&imm_mid=0ebfba&cmp=em-data-na-na-newsltr_20170104)
 * [Convolutional Sequence to Sequence Learning](https://arxiv.org/pdf/1705.03122.pdf)
+* [Connect four perfer solver](http://blog.gamesolver.org)
