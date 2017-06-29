@@ -2,6 +2,7 @@
 Here are a few links to introduce to the different concepts which might be used in this project to create strong game player bots using machine learnig techniques.
 Please comment / review the usefulness of these links and feel free to suggest more related links.
 
+* [Cheat Sheets for deep learning](https://github.com/kailashahirwar/cheatsheets-ai?imm_mid=0f3eba&cmp=em-data-na-na-newsltr_20170628)
 * [An ANN implementation in erlang](https://github.com/Grzego/erlang-ann)
 * [TensorFlow Erlang Tools/Interfaces : GuildAI](https://github.com/guildai)
 * [TensorFlow](https://www.tensorflow.org/)
