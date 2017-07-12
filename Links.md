@@ -2,6 +2,7 @@
 Here are a few links to introduce to the different concepts which might be used in this project to create strong game player bots using machine learnig techniques.
 Please comment / review the usefulness of these links and feel free to suggest more related links.
 
+* [Understanding the difficulty of training deep feedforward neural networks](http://proceedings.mlr.press/v9/glorot10a/glorot10a.pdf)
 * [Efficient BackProp](http://yann.lecun.com/exdb/publis/pdf/lecun-98b.pdf)
 * [Cheat Sheets for deep learning](https://github.com/kailashahirwar/cheatsheets-ai?imm_mid=0f3eba&cmp=em-data-na-na-newsltr_20170628)
 * [An ANN implementation in erlang](https://github.com/Grzego/erlang-ann)
