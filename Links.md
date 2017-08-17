@@ -2,6 +2,7 @@
 Here are a few links to introduce to the different concepts which might be used in this project to create strong game player bots using machine learnig techniques.
 Please comment / review the usefulness of these links and feel free to suggest more related links.
 
+* [Cheat Sheets for AI, NN, ML, DL & Big Data](https://becominghuman.ai/cheat-sheets-for-ai-neural-networks-machine-learning-deep-learning-big-data-678c51b4b463?imm_mid=0f57e6)
 * [YANNI, yet-another neural-net implementation, intro blog](http://blog.ikura.co/posts/yanni-sings.html)
 * [Yanni, yet-another-neural-net-implementation, site](https://bitbucket.org/nato/yanni)
 * [Understanding the difficulty of training deep feedforward neural networks](http://proceedings.mlr.press/v9/glorot10a/glorot10a.pdf)
