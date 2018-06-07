@@ -2,6 +2,7 @@
 Here are a few links to introduce to the different concepts which might be used in this project to create strong game player bots using machine learnig techniques.
 Please comment / review the usefulness of these links and feel free to suggest more related links.
 
+* [The 3 Tricks That Made AlphaGo Zero Work](https://hackernoon.com/the-3-tricks-that-made-alphago-zero-work-f3d47b6686ef)
 * [Simple Alpha(Go) Zero Tutorial](https://web.stanford.edu/~surag/posts/alphazero.html)
 * [AlphaGo Zero](https://www.nature.com/articles/nature24270.epdf?author_access_token=VJXbVjaSHxFoctQQ4p2k4tRgN0jAjWel9jnR3ZoTv0PVW4gB86EEpGqTRDtpIz-2rmo8-KG06gqVobU5NSCFeHILHcVFUeMsbvwS-lxjqQGg98faovwjxeTUgZAUMnRQ)
 * [The Neural Network Zoo in Pictures](http://www.asimovinstitute.org/neural-network-zoo/)
