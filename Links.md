@@ -2,6 +2,8 @@
 Here are a few links to introduce to the different concepts which might be used in this project to create strong game player bots using machine learnig techniques.
 Please comment / review the usefulness of these links and feel free to suggest more related links.
 
+* [Teach a machine to learn Connect4](https://medium.com/applied-data-science/how-to-build-your-own-alphazero-ai-using-python-and-keras-7f664945c188)
+* [Go engine with no human-provided knowledge C++](https://github.com/gcp/leela-zero)
 * [The 3 Tricks That Made AlphaGo Zero Work](https://hackernoon.com/the-3-tricks-that-made-alphago-zero-work-f3d47b6686ef)
 * [Simple Alpha(Go) Zero Tutorial](https://web.stanford.edu/~surag/posts/alphazero.html)
 * [AlphaGo Zero](https://www.nature.com/articles/nature24270.epdf?author_access_token=VJXbVjaSHxFoctQQ4p2k4tRgN0jAjWel9jnR3ZoTv0PVW4gB86EEpGqTRDtpIz-2rmo8-KG06gqVobU5NSCFeHILHcVFUeMsbvwS-lxjqQGg98faovwjxeTUgZAUMnRQ)
