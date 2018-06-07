@@ -3,7 +3,7 @@ Here are a few links to introduce to the different concepts which might be used 
 Please comment / review the usefulness of these links and feel free to suggest more related links.
 
 * [Simple Alpha(Go) Zero Tutorial](https://web.stanford.edu/~surag/posts/alphazero.html)
-* [AlphaGo Zeo](https://en.wikipedia.org/wiki/AlphaGo_Zero)
+* [AlphaGo Zero](https://www.nature.com/articles/nature24270.epdf?author_access_token=VJXbVjaSHxFoctQQ4p2k4tRgN0jAjWel9jnR3ZoTv0PVW4gB86EEpGqTRDtpIz-2rmo8-KG06gqVobU5NSCFeHILHcVFUeMsbvwS-lxjqQGg98faovwjxeTUgZAUMnRQ)
 * [The Neural Network Zoo in Pictures](http://www.asimovinstitute.org/neural-network-zoo/)
 * [AlphaGo How it works](https://www.tastehit.com/blog/google-deepmind-alphago-how-it-works/)
 * [Cheat Sheets for AI, NN, ML, DL & Big Data](https://becominghuman.ai/cheat-sheets-for-ai-neural-networks-machine-learning-deep-learning-big-data-678c51b4b463?imm_mid=0f57e6)
