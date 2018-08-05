@@ -2,6 +2,7 @@
 Here are a few links to introduce to the different concepts which might be used in this project to create strong game player bots using machine learnig techniques.
 Please comment / review the usefulness of these links and feel free to suggest more related links.
 
+* [Distributed TensorFlow with GPUs - Chicago Meetup - June 22 2017](https://www.slideshare.net/cfregly/high-performance-distributed-tensorflow-with-gpus-tensorflow-chicago-meetup-june-22-2017)
 * [GuildAI Toolkit for TensorFlow and Keras](https://www.guild.ai)
 * [Applying the DL techniques from Alpha Go to play tic-tac-toe](https://github.com/DanielSlater/AlphaToe)
 * [A clean implementation based on AlphaZero](https://github.com/suragnair/alpha-zero-general)
