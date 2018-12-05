@@ -2,6 +2,7 @@
 Here are a few links to introduce to the different concepts which might be used in this project to create strong game player bots using machine learnig techniques.
 Please comment / review the usefulness of these links and feel free to suggest more related links.
 
+* [AlphaZero for Gomoku](https://github.com/junxiaosong/AlphaZero_Gomoku)
 * [AlphaGo Zero Clone in Tensorflow](https://github.com/yutingyue514/alphago0)
 * [Simple Alpha(Go) Zero Tutorial](https://web.stanford.edu/~surag/posts/alphazero.html)
 * [Simple Implementation of AlphaGo Zero on Connect4](https://github.com/yichen914/MyAlphaGoZeroOnConnect4)
