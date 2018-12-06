@@ -53,3 +53,4 @@ Please comment / review the usefulness of these links and feel free to suggest m
 * [Convolutional Sequence to Sequence Learning](https://arxiv.org/pdf/1705.03122.pdf)
 * [Connect four perfect solver](http://blog.gamesolver.org)
 * [Piton: Pooled Python runtime framework](https://hex.pm/packages/piton)
+* [AppliedDataSciencePartners DeepReinforcementLearning](https://github.com/AppliedDataSciencePartners/DeepReinforcementLearning)
